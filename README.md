@@ -1,16 +1,69 @@
-## Hi there 👋
+# Olá, eu sou Diego Suguiuti 👋
 
-<!--
-**DiegoSuguiuti/DiegoSuguiuti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher & Engineer | Product Development | Research & Development | Automotive | Innovation | Project Manager | Manager
 
-Here are some ideas to get you started:
+## 🎯 Áreas de atuação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Automotive Embedded Software
+- ECU Development & Validation
+- Powertrain Systems
+- Electric Vehicles (EV)
+- Functional Safety (ISO 26262)
+- Automotive Cybersecurity
+- Industry 4.0
+- Artificial Intelligence
+- Data Analytics & Big Data
+- Product Development
+- Systems Engineering
+
+---
+
+## 🔬 Atualmente
+
+- 🎓 Mestrando em Engenharia Elétrica – UNICAMP
+- ⚡ Pesquisador em Mobilidade Elétrica e Infraestrutura de Recarga
+- 🚗 Desenvolvimento de ECUs Powertrain
+- 🤖 Aplicações de IA para Engenharia Automotiva
+- 📊 Projetos de Big Data e Analytics
+
+---
+
+## 🛠 Tecnologias
+
+### Linguagens
+
+- Python
+- C
+- C++
+- SQL
+- Java
+
+### Automotive
+
+- CAN
+- LIN
+- UDS
+- DoIP
+- J1939
+- Automotive Ethernet
+- CAPL
+- OBD Diagnostics
+- AUTOSAR (conceitos)
+- ASPICE
+- ISO 26262
+
+### Ferramentas
+
+- Vector CANoe
+- CANalyzer
+- DOORS
+- Jira
+- Confluence
+- Git
+- GitLab
+- Azure DevOps
+- Jenkins
+
+
+
+> “Engineering is where physics meets software and innovation becomes reality.”
