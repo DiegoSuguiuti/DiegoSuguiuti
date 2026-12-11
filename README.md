@@ -1,4 +1,4 @@
-# Olá, eu sou Diego Suguiuti 👋
+# Olá, eu sou Diego Suguiuti 
 
 Researcher & Engineer | Product Development | Research & Development | Automotive | Innovation | Project Manager | Manager
 
