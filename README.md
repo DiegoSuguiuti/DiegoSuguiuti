@@ -52,18 +52,4 @@ Researcher & Engineer | Product Development | Research & Development | Automotiv
 - ASPICE
 - ISO 26262
 
-### Ferramentas
-
-- Vector CANoe
-- CANalyzer
-- DOORS
-- Jira
-- Confluence
-- Git
-- GitLab
-- Azure DevOps
-- Jenkins
-
-
-
 > “Engineering is where physics meets software and innovation becomes reality.”
